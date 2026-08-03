@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(40, 49, 49);
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.divs{
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid aliceblue;
+    flex: 1;
+}
+
+#span{
+    color: aquamarine;
+}
+
+.container{
+    display: flex;
+}

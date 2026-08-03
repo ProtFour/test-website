@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style src="style.css"></style>
+        <link rel="stylesheet" href="style.css">
+
+        <script src="code.js" defer></script>
+
+        <title>test website</title>
+    </head>
+    <body>
+        <h1>this is a title!</h1>
+        <p>this is some body text</p>
+        <hr></hr>
+        <div class="divs">
+            <h2>this is the first div</h2>
+            <p>this first div has some body text, <br> which can span multiple lines by using the br tag</p>
+            <p>this div also has the <span id="span">span tag</span> which changes the <br> style of text while staying in the same line. in <br> this case, it changes the colour of the text</p>
+        </div>
+        <div class="divs">
+            <h2>this is the second div</h2>
+            <button onclick="clickMe()">this div contains a button that increases a counter below</button>
+            <span><button onclick="reset()">this button resets the counter</button></span>
+            <br><br>
+            <div class="divs">
+                <p id="clicks">total clicks is <span id="span">0</span></p>
+                <p id="show"></p>
+                <p id="meaningoflife"></p>
+            </div>
+            <br>
+        </div>
+        <div class="container">
+            <div class="divs">
+                <h2>this is the third div</h2>
+                <p>we are positioned next to eachother by using a container div to contain us, as <span id="span">span</span> tags do not work with divs</p>
+            </div>
+            <div class="divs">
+                <h2>and this the fourth</h2>
+                <p>my height is also controlled by the div with the most height</p>
+            </div>
+        </div>
+        <hr>
+        <p>so this is just a test for <span id="span">html</span>, <span id="span">css</span> and <span id="span">javascript</span> <br> next, i will try to make something actually good and useful</p>
+        <h4>thanks for staying!</h4>
+    </body>
+</html>
